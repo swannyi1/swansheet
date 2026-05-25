@@ -5,6 +5,7 @@ import java.sql.DriverManager;
 
 public class DbConnection {
     public static Connection getConnection() {
+    	System.out.println("good");
         Connection con = null;
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
